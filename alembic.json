@@ -16,5 +16,11 @@
   },
   "unitTerm": "module",
   "theme": "light-neat-3",
-  "createdAt": "2026-06-18T05:51:57.058Z"
+  "createdAt": "2026-06-18T05:51:57.058Z",
+  "chapters": [
+    {
+      "slug": "01-getting-started",
+      "title": "M01 Introduction"
+    }
+  ]
 }
