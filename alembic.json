@@ -18,6 +18,10 @@
     {
       "slug": "01-getting-started",
       "title": "M01 Introduction"
+    },
+    {
+      "slug": "02-polymerization",
+      "title": "M02 Polymerization"
     }
   ],
   "unitTerm": "module",
