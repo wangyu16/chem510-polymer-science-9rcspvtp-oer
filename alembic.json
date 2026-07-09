@@ -14,13 +14,13 @@
     "owner": "wangyu16",
     "name": "chem510-polymer-science-9rcspvtp-private"
   },
-  "unitTerm": "module",
-  "theme": "light-neat-3",
-  "createdAt": "2026-06-18T05:51:57.058Z",
   "chapters": [
     {
       "slug": "01-getting-started",
       "title": "M01 Introduction"
     }
-  ]
+  ],
+  "unitTerm": "module",
+  "theme": "light-neat-3",
+  "createdAt": "2026-06-18T05:51:57.058Z"
 }

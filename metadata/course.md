@@ -6,7 +6,7 @@
 ## Description
 
 A short overview of the course — this first paragraph is what other educators see on Discover.
-
+ 
 ## Tags / keywords
 
 
