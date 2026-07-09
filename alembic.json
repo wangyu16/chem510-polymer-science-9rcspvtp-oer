@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "packageId": "pkg-chem510-polymer-science-9rcspvtp",
+  "title": "CHEM510 - Polymer Science",
+  "description": "",
+  "discipline": "chemistry",
+  "courseContext": {},
+  "license": "CC-BY-4.0",
+  "unitTerm": "module",
+  "createdAt": "2026-06-18T05:51:57.058Z",
+  "publicRepo": {
+    "owner": "wangyu16",
+    "name": "chem510-polymer-science-9rcspvtp-oer"
+  },
+  "privateRepo": {
+    "owner": "wangyu16",
+    "name": "chem510-polymer-science-9rcspvtp-private"
+  }
+}
