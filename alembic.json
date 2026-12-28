@@ -6,14 +6,6 @@
   "discipline": "chemistry",
   "courseContext": {},
   "license": "CC-BY-4.0",
-  "publicRepo": {
-    "owner": "wangyu16",
-    "name": "chem510-polymer-science-9rcspvtp-oer"
-  },
-  "privateRepo": {
-    "owner": "wangyu16",
-    "name": "chem510-polymer-science-9rcspvtp-private"
-  },
   "chapters": [
     {
       "slug": "01-getting-started",
